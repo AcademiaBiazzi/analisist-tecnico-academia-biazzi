@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom dark theme colors */
+@layer base {
+  :root {
+    --color-bg: hsl(220, 15%, 12%);
+    --color-accent: hsl(160, 60%, 45%);
+    --color-text: hsl(0, 0%, 90%);
+  }
+}
+
+html {
+  font-family: 'Inter', sans-serif;
+}
